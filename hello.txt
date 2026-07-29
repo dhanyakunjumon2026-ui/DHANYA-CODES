@@ -1,1 +1,5 @@
+My First Program
+
 Hello, GitHub!
+My name is Dhanya Kunjumon.
+This is my first GitHub program.
